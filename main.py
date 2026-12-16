@@ -14,8 +14,8 @@ Spills (Duo paid, hidden):
 Acme INV1 overdue 1200 Hi Acme INV1: overdue $1200, fix today
 Beta INV2 mismatch 800 Hi Beta INV2: mismatch $800, fix today
 Core INV3 missing PO 500 Hi Core INV3: missing PO $500, fix today
-Use: daily AP chase; today's actions, big $ first, ready msg; else All clear ✓.
-Errors: #SPILL! clear right/below; dates/$ not text (text date never overdue; text $ false mismatch); Paid Y/y, no spaces; rows>49 raise 50; #NAME? needs 365 not Sheets; locale ; for ,.
+Use: daily AP chase, big $ first, ready msg; else All clear ✓.
+Errors: #SPILL! clear area; #CALC!/#VALUE!=bad type date/$/Paid (empty FILTER guarded); text date never overdue, text $ false mismatch; Paid Y/y only; >49 rows raise 50; #NAME? 365 only; locale ; for ,.
 """
 
 
